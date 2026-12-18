@@ -1,13 +1,24 @@
+---
+description: Workspace standards for generating, structuring, and formatting new novels
+alwaysApply: true
+---
+
 # Novel Generation Standards (Workspace Automation Rule)
 
-Whenever the user starts or writes a new novel/book in `generated_novels/<Book_Title>/`, ALWAYS follow these standards automatically without asking the user to repeat them:
+Whenever the user starts or writes a new novel/book in `generated_novels/<Creator>/<Book_Title>/`, ALWAYS follow these standards automatically without asking the user to repeat them:
+
+## 0. Pre-Flight Check (Avoid Past Mistakes)
+* Before outlining a new book, check `BOOKS_CATALOG.md` and `BOOK_RULES.md` to avoid repeating premises, power systems, or past pacing/formatting mistakes.
+* Whenever a new editorial, formatting, or prose correction is made, log it in `BOOK_RULES.md` or `BOOKS_CATALOG.md` so future books benefit automatically.
 
 ## 1. Folder & File Structure
-* Create the project under `generated_novels/<Book_Title>/`:
+* Create the project under `generated_novels/<Creator>/<Book_Title>/`:
   * `STORY_BIBLE.md` — Standardized Name & Lore Localization Table, Power System, Anti-Repetition Rules, and Master Arc Roadmap.
   * `CHAPTER_LOG.json` — Sequential state ledger (`chapter`, `title`, `location`, `active_arc`, `power_tier`, `key_characters`, `plot_thread_resolved`, `next_hook`).
   * `BEAT_SHEET_XXX_YYY.md` — 5-chapter beat sheets before writing chapters.
   * `chapters/` — **Every chapter MUST be saved as a separate `.txt` file** (`chapter_001.txt`, `chapter_002.txt`, etc.). Never put the whole book into a single file unless explicitly requested.
+  * `covers/` — Store all cover images (`cover_*.jpg`) here.
+  * `volumes/` — Store compiled arc/volume `.md` files here.
 
 ## 2. Chapter Length, Formatting & Pacing
 * **Strict Word Count:** **1,000 – 1,200 words** per chapter (never under 1,000 words).
@@ -27,4 +38,4 @@ Whenever the user starts or writes a new novel/book in `generated_novels/<Book_T
 ## 4. Anti-Repetition & Continuity Engine
 * **One-Beat Rule:** Never repeat a scene, confrontation, bloodline test, or system notification that already occurred.
 * **Compressed System Prompts:** Keep system notifications under 3 lines; no full stat dumps unless a major tier breakthrough occurs.
-* **State Ledger:** Append a `<!-- LEDGER: [...] -->` comment at the end of each chapter and update `CHAPTER_LOG.json`.
+* **State Ledger:** Update `CHAPTER_LOG.json` after every chapter (do **not** append `<!-- LEDGER: ... -->` HTML comments to `.txt` chapter files).
