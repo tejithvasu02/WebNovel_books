@@ -18,7 +18,9 @@ def create_character(
     pronouns: List[str],
     role: str,
     voice_notes: str = "",
-    canon_traits: str = ""
+    canon_traits: str = "",
+    current_state: str = "",
+    relationship_stage: str = ""
 ) -> Dict[str, Any]:
     gender_norm = gender.strip().lower()
     if not pronouns:
@@ -36,6 +38,8 @@ def create_character(
         "role": role.strip(),
         "voice_notes": voice_notes.strip() or "Distinct, natural spoken human dialogue",
         "canon_traits": canon_traits.strip(),
+        "current_state": current_state.strip(),
+        "relationship_stage": relationship_stage.strip(),
     }
 
 
@@ -63,6 +67,8 @@ def main():
     parser.add_argument("--role", default="Main Cast", help="Character story role")
     parser.add_argument("--voice", default="", help="Voice habits, cadence, vocabulary quirks")
     parser.add_argument("--traits", default="", help="Canon traits, physical appearance, abilities")
+    parser.add_argument("--state", default="", help="Current arc state (level, gear, injuries, location)")
+    parser.add_argument("--relationship", default="", help="Current relationship/rivalry stage with protagonist")
     parser.add_argument("--list", action="store_true", help="List all characters in registry")
 
     args = parser.parse_args()
@@ -80,6 +86,8 @@ def main():
             role=args.role,
             voice_notes=args.voice,
             canon_traits=args.traits,
+            current_state=args.state,
+            relationship_stage=args.relationship,
         )
         # Check if already exists; if so, update
         updated = False
@@ -103,6 +111,10 @@ def main():
                 print(f"  Voice: {c['voice_notes']}")
             if c.get("canon_traits"):
                 print(f"  Lore:  {c['canon_traits']}")
+            if c.get("current_state"):
+                print(f"  State: {c['current_state']}")
+            if c.get("relationship_stage"):
+                print(f"  Rel:   {c['relationship_stage']}")
         print("-" * 75)
     else:
         parser.print_help()

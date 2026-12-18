@@ -60,6 +60,17 @@ BANNED_AI_PATTERNS = [
     r"\b(?:scent|smell) of ozone\b",
     r"\bunseen atmospheric pressure\b",
     r"\bprimal terror\b",
+    # Expanded WebNovel / AI filler tells
+    r"\bsmirked\b",
+    r"\bdarkly\b",
+    r"\bvisceral\b",
+    r"\bpredatory\b",
+    r"\beyes widened\b",
+    r"\bshattered the silence\b",
+    r"\bmassive\b",
+    r"\bcolossal\b",
+    r"\btapestry\b",
+    r"\bsymphony\b",
 ]
 
 # Replacement suggestions for minor automatic sanitization
