@@ -1,0 +1,130 @@
+import unittest
+
+from litharness import sheet
+
+SYSTEM = """A blue pane only he can see.
+Ladder: Iron, Bronze -> Silver, Gold
+Start:
+- [Rank: Iron]
+[Slots: 1/1]
+
+[Grip: 3]
+People: none here
+"""
+RANKS = ["Iron", "Bronze", "Silver", "Gold"]
+
+
+class SheetTests(unittest.TestCase):
+    def test_ladder_and_values(self):
+        self.assertEqual(sheet.ladder(SYSTEM), RANKS)
+        self.assertEqual(sheet.value("12", RANKS), (12, None))
+        self.assertEqual(sheet.value("bronze", RANKS), (2, None))
+        self.assertEqual(sheet.value("3 / 5", RANKS), (3, 5))
+        for raw in ("twelve", "-3", "Copper", "1 of 3"):
+            self.assertIsNone(sheet.value(raw, RANKS), raw)
+        for raw in ("3, Holdfast, Gill, Joint Lock", "3 — Holdfast", "3 (two active)", "3 - spent"):
+            self.assertEqual(sheet.value(raw, RANKS), (3, None), raw)  # serials/slot ch03: a count with its gloss
+        self.assertEqual(sheet.value("Bronze (since dawn)", RANKS), (2, None))
+        self.assertEqual(sheet.value("16 -> 18", RANKS), (18, None))
+        self.assertEqual(sheet.value("Iron → Bronze", RANKS), (2, None))
+        self.assertEqual(sheet.value("100/100 -> 120/120", RANKS), (120, 120))
+        self.assertEqual(sheet.replay({"Agility": "16"}, "[Agility: 16 -> 18]\n", RANKS)[0]["Agility"], "18")
+        self.assertEqual(sheet.replay({"Health": "50/50"}, "[Health: 60/60 (Restored)]\n", RANKS)[0]["Health"], "60/60")
+        after_d, ev_d = sheet.replay({"Unspent Points": "0", "Health": "50/50"}, "[Unspent Points: +3]\n[Health: +10]\n", RANKS)
+        self.assertEqual(after_d, {"Unspent Points": "3", "Health": "50/50"})
+        self.assertEqual([(k, l, o, n) for k, l, o, n, _ in ev_d], [("rise", "Unspent Points", "0", "3")])
+        self.assertEqual(sheet.order("0/4", RANKS), 4)
+
+    def test_start_lines_become_the_first_sheet(self):
+        self.assertEqual(sheet.start(SYSTEM), {"Rank": "Iron", "Slots": "1/1", "Grip": "3"})
+        self.assertEqual(sheet.start("Start: [Rank: Iron] [Slots: 1/1]\nPeople: two"),
+                         {"Rank": "Iron", "Slots": "1/1"})
+        with_cards = "Start:\n\n[Rank: Iron]\n[Level: 1]\n\nAttributes are Might and Will.\n\n[Skill: Fusion]\n[Cost: 20 Mana]\n"
+        self.assertEqual(sheet.start(with_cards), {"Rank": "Iron", "Level": "1"})
+        self.assertEqual(sheet.read(sheet.render(sheet.start(SYSTEM))), sheet.start(SYSTEM))
+
+    def test_only_whole_bracket_lines_are_status_lines(self):
+        page = "[STATUS] Owen, rank 2\nHe said [Grip: 4] quietly.\n  [Grip: 4]  \n[The System hums]\n"
+        self.assertEqual([(label, raw) for label, raw, _ in sheet.fields(page)], [("Grip", "4")])
+
+    def test_replay_keeps_the_last_value_and_names_each_change(self):
+        before = sheet.start(SYSTEM)
+        page = ("[rank: Bronze]\nHe ran.\n[Slots: 0/2]\n[Grip: 2]\n[Skill: Air Step]\n"
+                "[Breath: 3]\n[Slots: 0/2]\n")
+        after, events = sheet.replay(before, page, RANKS)
+        self.assertEqual(after, {"Rank": "Bronze", "Slots": "0/2", "Grip": "2", "Breath": "3"})
+        self.assertEqual([(kind, label) for kind, label, *_ in events],
+                         [("rise", "Rank"), ("rise", "Slots"), ("fall", "Grip"), ("new", "Breath")])
+        self.assertEqual(events[0][2:4], ("Iron", "Bronze"))
+
+    def test_skill_cards_and_notice_labels_never_corrupt_hero_sheet(self):
+        before = {"Rank": "Silver", "Level": "1", "Mana": "20/24"}
+        page = (
+            "[Skill Seed: Skim]\n[Rank: Iron]\n[Cost: 4]\n\n"
+            "[Required rank: Gold]\n[Level Gained: 2]\n[XP Gained: 250]\n[Promotion Available: Gold]\n"
+            "[Mana Required: 7]\n[Link Cost: 8]\n[Hunt Berth Awarded: Iron]\n[Claim Line Anchored: 6]\n[Durability: 94/100]\n[Ash-Vein Runeblade Durability: 180/180]\n[Fracture Load Reduced: 24/100]\n[Health Recovery: 39]\n[Cauldron Expansion Complete: 125]\n[Furnace Heat Stabilized: 45/120]\n[Rank Breakthrough: Silver]\n[Notification: Deck Strain 86/100]\n[Alert: Threshold 90/100]\n\n"
+            "[Skill Taken: Ballast]\n[Skill Rank: 1]\n[Grade: Mark]\n[Mana Cost: 4]\n"
+            "[Level Up: 2]\n[Level: 2]\n[Mana: 16/24]\n\n"
+            "[Enemy Sigil Copied: Wake Fang]\n[Mana: 18/24]\n[Skill: Wake Fang]\n[Rank: Iron]\n\n"
+            "[Item: Sea Chart]\n[Charted Depth: Gold]\n[Durability: 94/100]\n\n"
+            "[Recognized Contest: Heat One]\n[Candidates Remaining: 1]\n[Level: 2]\n\n"
+            "[PREY SLAIN: Steppe Drake — Level 6]\n[Experience Gained: +400 XP]\n[Unspent Points: 3]\n\n"
+            "[Enemy Slain: Jade Viper]\n[Target Grade: Bronze — Peak]\n[Level Up! Initiate Level 2 -> Level 3]\n[Mind Threshold Reached: 20 — Schematic Unlocked!]\n[LONG-RANGE APEX SIGNATURES LOCKED ONTO YOUR TRAIL: 3]\n\n"
+            "[Target Slain: Centipede]\n[Level Up: 3 -> 4]\n[Mana: 22/24]\n\n"
+            "[Mana: 16/24 | Fracture Load: 54/100 -> 60/100]\n"
+            "[Experience Gained: +300 XP | Level Up! Level 4 -> Level 5]\n\n"
+            "[Target Neutralized: Gou Ren]\n[Level Up! Level: 6]\n[Rank Promotion: Bronze -> Silver]\n[Rank Up! Rank: Bronze -> Silver]\n[Attributes Updated: Strength 15, Toughness 20]\n\n"
+            "[Title Unlocked: Fate-Thief (+2 Resolve)]\n[Rank: Iron]\n[Resolve: 19]\n\n"
+            "[Reward: +1 Arcana]\n[Rank: Iron]\n[Arcana: 21]\n\n"
+            "[Core: Plated Rift Boar]\n[Grade: Rare]\n[Mana: 99/99]\n\n"
+            "[Ration Pearl: Sealed]\n[Stored Mana: 2]\n\n"
+            "[Target: Ash Wyvern]\n[Rank: Gold]\n[Level: 99]\n[Health: 999/999]\n"
+        )
+        after, events = sheet.replay(before, page, RANKS)
+        self.assertEqual(after, {"Rank": "Silver", "Level": "6", "Mana": "16/24", "Unspent Points": "3", "Fracture Load": "60/100", "Strength": "15", "Toughness": "20", "Resolve": "19", "Arcana": "21"})
+        self.assertEqual([(kind, label) for kind, label, *_ in events], [("rise", "Level"), ("new", "Unspent Points"), ("rise", "Level"), ("rise", "Level"), ("new", "Fracture Load"), ("rise", "Level"), ("rise", "Level"), ("new", "Strength"), ("new", "Toughness"), ("new", "Resolve"), ("new", "Arcana")])
+        # Isolated enemy-appraisal rank flashes jumping >2 Ladder tiers are ignored (even with glosses).
+        big_ranks = ["Spark", "Fang", "Horn", "Mantle", "Apex"]
+        after2, ev2 = sheet.replay({"Rank": "Spark"}, "[Rank: Apex (Enemy)]\n\n[Rank: Fang]\n", big_ranks)
+        self.assertEqual(after2["Rank"], "Fang")
+        self.assertEqual([(k, o, n) for k, _, o, n, _ in ev2], [("rise", "Spark", "Fang")])
+        self.assertEqual(sheet.start("**Start** (at awakening):\n[Rank: Ash]\n[Level: 1]\n\nNext:\n[Rank: Gold]\n"),
+                         {"Rank": "Ash", "Level": "1"})
+        fenced = "Start:\n```text\n[Rank: Chalk]\n[Level: 1]\n```\n\n```text\n[Inscription Captured: Heel]\n[Skill Rank: Chalk]\n```\n"
+        self.assertEqual(sheet.start(fenced), {"Rank": "Chalk", "Level": "1"})
+        bang, ev3 = sheet.replay({"Level": "4", "Fracture Load": "76/100"}, "[Level: 5!]\n[Fracture Load: 76/100 -> 92/100!]\n[Fracture Load Surging: 92/100!]\n", ["Iron", "Bronze"])
+        self.assertEqual(bang, {"Level": "5", "Fracture Load": "92/100"})
+        self.assertEqual([(k, l, n) for k, l, _, n, _ in ev3], [("rise", "Level", "5")])
+        kill_stat, ev4 = sheet.replay({"Rank": "Iron", "Palate": "47"}, "[Target Slain: Serpent]\n[Rank: Gold]\n[Grade: Prime]\n[Cauldron Heat Cap Expanded: 150]\n[COMBAT ELIMINATIONS: 2 — DISABLED]\n[Palate: 50]\n", RANKS)
+        self.assertEqual(kill_stat, {"Rank": "Iron", "Palate": "50"})
+        self.assertEqual([(k, l, n) for k, l, _, n, _ in ev4], [("rise", "Palate", "50")])
+        up_stat, ev5 = sheet.replay({"Sigil Slots": "1/1"}, "[Weapon Upgraded: Rapier]\n[Grade: Rare]\n[Effect: Dual channel.]\n[Sigil Slots: 1/1 -> 2/2]\n", RANKS)
+        self.assertEqual(up_stat, {"Sigil Slots": "2/2"})
+        self.assertEqual([(k, l, n) for k, l, _, n, _ in ev5], [("rise", "Sigil Slots", "2/2")])
+        mob, ev6 = sheet.replay({"Level": "1"}, "[Glassback Salamander]\n[Level: 5]\n[Target Grade: Uncommon]\n[Spore Alpha]\n[Level: 6]\n[Estimated Threat Grade: Gold]\n", RANKS)
+        self.assertEqual((mob, ev6), ({"Level": "1"}, []))
+        pool_sh, ev7 = sheet.replay({"Health": "84/140", "Mana": "420/420", "Neural Sync": "14"}, "[Health: 140 -> 160]\n[Health: 120]\n[Current Mana: 365/420]\n[Max Mana: 470]\n[Neural Sync: 17 (+3)]\n", RANKS)
+        self.assertEqual(pool_sh, {"Health": "120/160", "Mana": "470/470", "Neural Sync": "17"})
+        self.assertEqual([(k, o, n) for k, _, o, n, _ in ev7], [("rise", "84/140", "160/160"), ("rise", "365/420", "470/470"), ("rise", "14", "17")])
+        # Legacy notice lines in sheet.txt never wipe hero stats; XP+Level Up banners and Rank Ascension parse cleanly.
+        self.assertEqual(sheet.read("[Rank: Iron]\n[Level: 4]\n[Estimated Threat Grade: Gold]\n[Might: 14]\n"),
+                         {"Rank": "Iron", "Level": "4", "Might": "14"})
+        asc, ev8 = sheet.replay({"Rank": "Iron", "Level": "4"}, "[Experience Gained: +1,800 XP — Level Up! (Level 4 -> Level 5)]\n[Rank Breakthrough Triggered: Six-Element Catalytic Siphon Complete!]\n[RANK ASCENSION: Iron -> Bronze!]\n[Skill Level Up: Spark (Level 1 -> Level 2)]\n", RANKS)
+        self.assertEqual(asc, {"Rank": "Bronze", "Level": "5"})
+        self.assertEqual([(k, l, n) for k, l, _, n, _ in ev8], [("rise", "Level", "5"), ("rise", "Rank", "Bronze")])
+        cons, ev9 = sheet.replay({"Willpower": "17", "Agility": "56", "Arcana": "8"}, "[Item Consumed: Anchor Catalyst]\n[Mana Absorbed: 40]\n[Mana Regenerated: 340/340]\n[Spire Resonance Locked: 1/7]\n[Willpower: 19]\n\n[Equipment Bound: Manticore Wrap]\n[Agility: 58]\n\n[Item: Bog-Steel Saber]\n[Trait: Channeled Fuller]\n[Item Updated: Whetstone — 2/3 Charges Remaining]\n[Arcana: 9]\n", RANKS)
+        self.assertEqual((cons, [(k, l, n) for k, l, _, n, _ in ev9]), ({"Willpower": "19", "Agility": "58", "Arcana": "9"}, [("rise", "Willpower", "19"), ("rise", "Agility", "58"), ("rise", "Arcana", "9")]))
+        promo, ev10 = sheet.replay({"Rank": "Iron", "Level": "3"}, "[BOSS STAGE CLEARED — PROMOTION GRANTED]\n[Rank: Iron -> Bronze]\n[Level: 4]\n[1. Owen — Rank: Bronze | Level: 4]\n[2. Rival — Rank: Iron | Level: 3]\n[Recommended Level: 6–8]\n[STAGE LOCKDOWN IN 00:05]\n[Trophy: Feeding Palate]\n[Grade: Iron]\n[Uses: 1]\n", RANKS)
+        self.assertEqual((promo, [(k, l, n) for k, l, _, n, _ in ev10]), ({"Rank": "Bronze", "Level": "4"}, [("rise", "Rank", "Bronze"), ("rise", "Level", "4")]))
+        trial, ev11 = sheet.replay({"Rank": "Iron", "Pulse": "9/30"}, "[Wrong Knit: Hush Plates]\n[Pulse Cost Under Load: 14]\n\n[Scored bout: Tide-Measure]\n[Output cap: Bronze]\n[Exchanges: 3]\n\n[Rank Trial: White Congregation]\n[Contestants: 1]\n[Rank Award on Completion: Bronze]\n\n[Rank Trial Complete: White Congregation]\n[Bodies Surviving: 100/100]\n[Rank: Bronze]\n[Foreign Form Slots Occupied: 0/1]\n\nNext.\n\n[Rank Trial: Passed]\n[Trial Condition: Defeat opponent]\n[Catalyst Retained]\n[Rank: Silver]\n[Anchor Load: 1/2]\n[Heart Compatibility: Silver]\n[Bloodline Slot Opened: Silver]\n[Casualty Reports Attached: 1]\n[Distinct Breeder Records: 2]\n[Resident Population: 61,402]\n[Hunt XP Earned: 1]\n[Hunt XP Spent: 1]\n[Living Subjects in Household: 23]\n[Opening Bid: 300]\n[Charter Reserve Increase: 8]\n[Kills Credited: 0]\n[Bells Elapsed: 2/3]\n[Erased Memories in Custody: 0]\n[Destiny slots full: 2/2]\n[Rank Threshold Broken: Bronze]\n[Attribute Allocated: Agility 9 -> 10]\n\n[Gold Rank Trial Cleared]\n[Rank: Gold]\n", RANKS)
+        self.assertEqual((trial, [(k, l, n) for k, l, _, n, _ in ev11]), ({"Rank": "Gold", "Pulse": "9/30", "Foreign Form Slots Occupied": "0/1", "Anchor Load": "1/2", "Agility": "10"}, [("rise", "Rank", "Bronze"), ("new", "Foreign Form Slots Occupied", "0/1"), ("rise", "Rank", "Silver"), ("new", "Anchor Load", "1/2"), ("new", "Agility", "10"), ("rise", "Rank", "Gold")]))
+        self.assertEqual(sheet.replay({"Rank": "Hide Grade"}, "[Breakthrough Achieved: Fang Grade]\n[Rank: Fang Grade]", ["Hide Grade", "Fang Grade"])[0], {"Rank": "Fang Grade"})
+        prey_c, ev12 = sheet.replay({"Rank": "Iron", "Vitality": "15/65"}, "[PREY CONSUMED: Rift Drake]\n[Biomass Expended: 25]\n[Rank: Bronze]\n[Vitality: 11/85]\n", RANKS)
+        self.assertEqual((prey_c, [(k, l, n) for k, l, _, n, _ in ev12]), ({"Rank": "Bronze", "Vitality": "11/85"}, [("rise", "Rank", "Bronze"), ("rise", "Vitality", "11/85")]))
+        self.assertEqual(sheet.replay({"Rank": "Iron"}, "[Target Eliminated: Boss]\n[Rank Breakthrough]\n[Rank: Bronze]\n", RANKS)[0], {"Rank": "Bronze"})
+        self.assertEqual(sheet.replay({"Rank": "Iron", "Strain": "10/40"}, "[Loupe Strain: 28/25]\n[Strain: 20/40]\n", RANKS)[0], {"Rank": "Iron", "Strain": "20/40"})
+        self.assertEqual(sheet.replay({"Rank": "Provisional"}, "[Origin World: 419 — Foreclosed (Debt Transfer Active)]\n[Audit Docket: 7 — Open]\n", ["Provisional"])[0], {"Rank": "Provisional"})
+        salvage = "[Target: Belfry Crab]\n[Target Grade: Rare]\n[Effect: +24 Hull Mass, -44 Hunger Debt]\n[Hull Mass: 84/120]\n[Hunger Debt: 0/80]\n"
+        self.assertEqual(sheet.replay({"Hull Mass": "60/120", "Hunger Debt": "44/80"}, salvage, RANKS)[0], {"Hull Mass": "84/120", "Hunger Debt": "0/80"})
+        sk_exit = "[Skill Unlocked: Over-Conjugate]\n[Skill Rank: Draft]\n[Breath: 0/30]\n[Clarity: 11]\n"
+        self.assertEqual(sheet.replay({"Rank": "Draft", "Breath": "9/30", "Clarity": "10"}, sk_exit, ["Draft", "Clause"])[0], {"Rank": "Draft", "Breath": "0/30", "Clarity": "11"})
