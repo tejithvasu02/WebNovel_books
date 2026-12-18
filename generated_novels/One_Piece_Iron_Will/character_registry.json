@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Monkey D. Luffy",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Captain / Supreme Conqueror",
+    "voice_notes": "Unapologetic, straightforward, hearty laughter ('Shishishi!'), fearless, speaks with blunt honesty, fiercely loyal, refuses complicated schemes in favor of direct action",
+    "canon_traits": "Straw Hat captain. Never ate a Devil Fruit; trained by Garp with iron fist discipline. Possesses monstrous physical strength, Advanced Conqueror's Haki infusion (Haoshoku), internal-destruction Ryuo (Busoshoku), and Future Sight (Kenbunshoku). Unrestricted swimmer who laughs in deep ocean water."
+  },
+  {
+    "name": "Roronoa Zoro",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "First Mate / Master Swordsman",
+    "voice_notes": "Gruff, deadpan, focused, unyielding, speaks with quiet steel, dry gallows humor, zero tolerance for disrespect toward his captain",
+    "canon_traits": "Master of Three-Sword Style (Santoryu: Wado Ichimonji, Sandai Kitetsu, Enma). Zero Devil Fruit. Demonic physical endurance, master of cutting steel, Advanced Conqueror's Haki blade coating (King of Hell), impenetrable Armament Haki."
+  },
+  {
+    "name": "Nami",
+    "gender": "female",
+    "pronouns": [
+      "she",
+      "her",
+      "hers",
+      "herself"
+    ],
+    "role": "Navigator / Sea Tactician",
+    "voice_notes": "Sharp-tongued, pragmatic, quick-witted, expressive, keeps the boys in line with explosive exasperation, fiercely protective when lives are on the line",
+    "canon_traits": "Unrivaled ocean navigator and meteorologist. Wields the Sorcery Clima-Tact manipulating localized atmospheric pressure, micro-bursts, lightning, and ocean mirages. Sharp Observation Haki attuned to barometric drops and tidal shifts. Zero Devil Fruit, elite swimmer."
+  },
+  {
+    "name": "Sanji",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Cook / Striker Vanguard",
+    "voice_notes": "Suave, cynical banter with Zoro, chivalrous toward women, smooth smoker's cadence, fiery combat shouts, practical and observant",
+    "canon_traits": "Chef of the Baratie. Black Leg Style martial arts. Superhuman physical body, Diable Jambe and blue-hot Ifrit Jambe. Hardened Armament Haki, hypersonic kick speed, zero Devil Fruit. Supreme underwater mobility (Blue Walk)."
+  },
+  {
+    "name": "Franky",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Ship Engineer / Master Shipwright",
+    "voice_notes": "Boisterous, flamboyant ('SUPER!'), sentimental softie who cries at touching stories, brilliant technical mind beneath loud bravado",
+    "canon_traits": "Cyborg shipwright disciple of Tom. Zero Devil Fruit. Superhuman reinforced titanium and Seastone alloy chassis, Weapons Left, Radical Beam cannon, master of hull dynamics and naval propulsion (Coup de Burst)."
+  },
+  {
+    "name": "Trafalgar D. Water Law",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Combat Doctor / Chief Medical Officer",
+    "voice_notes": "Aloof, deadpan, cynical, professional medical cadence, irritated by Luffy's recklessness yet bound by iron honor and debt",
+    "canon_traits": "Prodigy surgeon of Flevance. Wields the cursed nodachi Kikoku. Zero Devil Fruit. Master of clinical anatomical strikes, pressure-point anesthesia, and scalpel-sharp Armament Haki that severs nerve pathways without wasting blood. Unrivaled battlefield trauma doctor."
+  },
+  {
+    "name": "Jinbe",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Helmsman / Master of the Tides",
+    "voice_notes": "Deep, rumbling, calm, honor-bound, respectful, acts as the steady moral anchor and veteran strategist of the crew",
+    "canon_traits": "Whale shark Fishman and Grandmaster of Fishman Karate. Zero Devil Fruit. Complete oceanic supremacy, water shockwave manipulation, impenetrable Iron Body Armament defense, can steer through any Grand Line maelstrom."
+  },
+  {
+    "name": "Yamato",
+    "gender": "female",
+    "pronouns": [
+      "she",
+      "her",
+      "hers",
+      "herself"
+    ],
+    "role": "Vanguard / Oni Heavy Bruiser",
+    "voice_notes": "Fierce, uninhibited, battle-hungry, enthusiastic, speaks with earnest warrior spirit and awe of the open ocean",
+    "canon_traits": "Oni warrior wielding the spiked kanabo Takeru. Zero Devil Fruit reliance. Immense natural physical toughness, Horned Oni heritage, Advanced Conqueror's Haki coating (Raimei Hakke), blistering speed and raw destructive impact."
+  },
+  {
+    "name": "Usopp",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Sniper / Recon Specialist",
+    "voice_notes": "Prone to panic and tall tales under stress, but laser-focused, deadly serious, and terrifyingly sharp when taking aim",
+    "canon_traits": "Sharpshooter using the Kuro Kabuto slingshot. Zero Devil Fruit. Awoken Advanced Observation Haki (Aura Detection and Trajectory Prediction over miles). Specialized arsenal of Pop Greens, Impact Dials, flash powder, and custom Seastone pellets."
+  },
+  {
+    "name": "Monkey D. Garp",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Marine Vice Admiral / Grandfather",
+    "voice_notes": "Loud, boisterous, laughs heartily, disciplinarian with 'Fists of Love', hates Celestial Dragons, blunt and unyielding",
+    "canon_traits": "Hero of the Marines. Pure raw strength, Galaxy Impact, no Devil Fruit, battleship bag trainer."
+  },
+  {
+    "name": "Shanks",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Emperor / Mentor",
+    "voice_notes": "Laid-back, charismatic, smiling, but capable of chilling pressure when friends are threatened",
+    "canon_traits": "Red-Haired Yonko. Master of Gryphon, Divine Departure (Kamusari), supreme Conqueror's Haki, zero Devil Fruit."
+  },
+  {
+    "name": "Gol D. Roger",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "The Late Pirate King (Legend / Legacy)",
+    "voice_notes": "Magnificent, grinning in the face of death, unstoppable ambition, voice of freedom",
+    "canon_traits": "Conquered the Grand Line with pure Haki and the sword Ace. Zero Devil Fruit."
+  },
+  {
+    "name": "Edward Newgate",
+    "gender": "male",
+    "pronouns": [
+      "he",
+      "him",
+      "his",
+      "himself"
+    ],
+    "role": "Whitebeard / Legend",
+    "voice_notes": "Deep, thunderous, paternal, values family above all treasure, calls allies 'sons'",
+    "canon_traits": "Strongest Man in the World. Murakumogiri naginata, monstrous Conqueror's and Armament Haki clashes."
+  }
+]

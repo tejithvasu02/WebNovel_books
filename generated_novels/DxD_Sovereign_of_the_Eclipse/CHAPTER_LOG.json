@@ -1,0 +1,586 @@
+﻿[
+    {
+        "chapter":  1,
+        "title":  "Crimson Overpass",
+        "location":  "Kuoh Overpass",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Low-Mid Devil (Boosted Gear x2)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Raynare",
+                               "Ddraig",
+                               "Rias Gremory"
+                           ],
+        "plot_thread_resolved":  "Raynare\u0027s ambush flipped; Sovereign Eclipse System awakened; Boosted Gear \u0026 Ddraig pact forged",
+        "next_hook":  "Rias Gremory and Akeno Himejima arrive via crimson magic circle"
+    },
+    {
+        "chapter":  2,
+        "title":  "The Crimson Heiress\u0027s Gambit",
+        "location":  "Kuoh Overpass",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Low-Mid Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Raynare",
+                               "Rias Gremory",
+                               "Akeno Himejima",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Refused Rias\u0027s Pawn offer; secured Raynare as prisoner",
+        "next_hook":  "Sona Sitri\u0027s surveillance familiar spotted watching Renji"
+    },
+    {
+        "chapter":  3,
+        "title":  "Ledger of the Student Council",
+        "location":  "Kuoh Academy Student Council",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sona Sitri",
+                               "Tsubaki Shinra",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Neutralized Sona\u0027s bloodline test; secured non-aggression pact \u0026 patrol map",
+        "next_hook":  "Night ambush against Kalawarner and Mittelt"
+    },
+    {
+        "chapter":  4,
+        "title":  "Feathers in the Rain",
+        "location":  "Kuoh Industrial District",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Raynare",
+                               "Kalawarner",
+                               "Mittelt",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Subdued Kalawarner and Mittelt; unlocked partial Crimson Tyrant Overdrive",
+        "next_hook":  "Freed Sellzen spotted at the abandoned church with an Excalibur fragment"
+    },
+    {
+        "chapter":  5,
+        "title":  "The Exorcist\u0027s Shadow",
+        "location":  "Kuoh Abandoned Church",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Freed Sellzen",
+                               "Grayfia Lucifuge",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Defeated Freed Sellzen \u0026 rogue Fallen Angels; claimed Excalibur fragment",
+        "next_hook":  "Grayfia Lucifuge confronts Renji in the church"
+    },
+    {
+        "chapter":  6,
+        "title":  "Aftermath in Cold Water",
+        "location":  "Dockside Warehouse \u0026 Kuoh Academy",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil (Recovering)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Raynare",
+                               "Ddraig",
+                               "Kiba Yuuto"
+                           ],
+        "plot_thread_resolved":  "Extracted Grigori dead-drop and Asia Argento\u0027s arrival intel from Raynare; deflected Kiba Yuuto",
+        "next_hook":  "Midnight interception at Kuoh Station for Asia Argento"
+    },
+    {
+        "chapter":  7,
+        "title":  "The Station Platform",
+        "location":  "Kuoh Station Freight Platform",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Asia Argento",
+                               "Koneko Toujou"
+                           ],
+        "plot_thread_resolved":  "Neutralized Fallen Angel handlers using flooded tracks \u0026 electrical breaker; rescued Asia",
+        "next_hook":  "Koneko Toujou intercepts Renji on the platform"
+    },
+    {
+        "chapter":  8,
+        "title":  "Two Heiresses, One Nun",
+        "location":  "Occult Research Clubroom",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Asia Argento",
+                               "Rias Gremory",
+                               "Sona Sitri",
+                               "Akeno Himejima"
+                           ],
+        "plot_thread_resolved":  "Placed Asia under ORC perimeter in exchange for non-interference",
+        "next_hook":  "Gold-trimmed letter from House of Phenex arrives on Rias\u0027s desk"
+    },
+    {
+        "chapter":  9,
+        "title":  "The Grigori Drop-Box",
+        "location":  "Kuoh Arcade Alley",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Ddraig",
+                               "Stray Devil"
+                           ],
+        "plot_thread_resolved":  "Raided Grigori dead-drop; drowned stray Devil\u0027s fire using water main",
+        "next_hook":  "Ledger reveals Kokabiel authorized a second strike team for Kuoh"
+    },
+    {
+        "chapter":  10,
+        "title":  "Weight of the Gauntlet",
+        "location":  "Kuoh Academy Rooftop",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Ddraig",
+                               "Akeno Himejima"
+                           ],
+        "plot_thread_resolved":  "Ddraig warns of permanent nerve damage from Overdrive",
+        "next_hook":  "Akeno warns that Riser Phenex\u0027s advance scouts are at the Kuoh border"
+    },
+    {
+        "chapter":  11,
+        "title":  "The Borderline",
+        "location":  "Kuoh Northern Cedar Woods",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Phenex Scouts",
+                               "Tsubaki Shinra"
+                           ],
+        "plot_thread_resolved":  "Baited Phenex scouts into Kokabiel\u0027s Fallen Angel vanguard",
+        "next_hook":  "Tsubaki Shinra holds a naginata to Renji\u0027s neck"
+    },
+    {
+        "chapter":  12,
+        "title":  "Tsubaki\u0027s Blade",
+        "location":  "Kuoh Northern Ridge",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Tsubaki Shinra"
+                           ],
+        "plot_thread_resolved":  "Showed Tsubaki the Grigori ledger; blocked Fallen Angel sniper with Leviathan water wall",
+        "next_hook":  "Two of Kokabiel\u0027s elites close in on the ridge"
+    },
+    {
+        "chapter":  13,
+        "title":  "Blood in the Cedars",
+        "location":  "Kuoh Northern Ridge",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil (Poisoned)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Tsubaki Shinra",
+                               "Sona Sitri",
+                               "Saji Genshirou"
+                           ],
+        "plot_thread_resolved":  "Defeated Kokabiel\u0027s elites with Tsubaki; took poisoned light-dagger cut",
+        "next_hook":  "Sona Sitri arrives and orders Renji to the infirmary"
+    },
+    {
+        "chapter":  14,
+        "title":  "The Sitri Ledger",
+        "location":  "Student Council Infirmary",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil (Recovering)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sona Sitri",
+                               "Tsubaki Shinra"
+                           ],
+        "plot_thread_resolved":  "Secured temporary alliance \u0026 Sitri bloodline archive access",
+        "next_hook":  "Riser Phenex manifests inside the Occult Research Clubroom"
+    },
+    {
+        "chapter":  15,
+        "title":  "The Phoenix\u0027s Shadow",
+        "location":  "Occult Research Clubroom",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil (Recovering)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Riser Phenex",
+                               "Rias Gremory",
+                               "Asia Argento",
+                               "Kiba Yuuto",
+                               "Koneko Toujou"
+                           ],
+        "plot_thread_resolved":  "Slipped past Riser\u0027s guards to check on Asia; confronted Riser",
+        "next_hook":  "Riser threatens to turn Renji to ash"
+    },
+    {
+        "chapter":  16,
+        "title":  "The Sitri Archives",
+        "location":  "Sitri Restricted Archives",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sona Sitri"
+                           ],
+        "plot_thread_resolved":  "Discovered internal hydro-compression technique to temper human tendons",
+        "next_hook":  "Raynare\u0027s spare dampening talisman pulses with an outside trace"
+    },
+    {
+        "chapter":  17,
+        "title":  "Tempering the Vessel",
+        "location":  "Dockside Warehouse",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil (Conditioned)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Ddraig",
+                               "Raynare"
+                           ],
+        "plot_thread_resolved":  "Survived internal hydro-compression + Boost conditioning; moved Raynare to Sitri safehouse",
+        "next_hook":  "Asia texts that ORC left for 10-day mountain training"
+    },
+    {
+        "chapter":  18,
+        "title":  "Empty Town",
+        "location":  "Kuoh Riverfront",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Tsubaki Shinra"
+                           ],
+        "plot_thread_resolved":  "Neutralized Kokabiel\u0027s riverfront trackers using river current",
+        "next_hook":  "Tsubaki warns Freed\u0027s backup arrived at the old church"
+    },
+    {
+        "chapter":  19,
+        "title":  "The Church Perimeter",
+        "location":  "Kuoh Abandoned Church",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "Mid-High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Tsubaki Shinra",
+                               "Kokabiel"
+                           ],
+        "plot_thread_resolved":  "Cleared church patrol silently; discovered Grigori relay crystal",
+        "next_hook":  "Kokabiel threatens to burn Kuoh before Riser\u0027s Rating Game"
+    },
+    {
+        "chapter":  20,
+        "title":  "The Three-Way Pact",
+        "location":  "Kuoh Academy Student Council",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil (25% Bloodline)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sona Sitri",
+                               "Tsubaki Shinra",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Formed formal alliance with Sona Sitri; bloodline reached 25% awakening",
+        "next_hook":  "Act I Phase 3: Bloodline Resonance \u0026 Riser Phenex"
+    },
+    {
+        "chapter":  21,
+        "title":  "The Magical Girl\u0027s Visit",
+        "location":  "Sitri Safehouse Courtyard",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Serafall Leviathan",
+                               "Sona Sitri"
+                           ],
+        "plot_thread_resolved":  "Survived Serafall\u0027s bloodline flash-freeze test; received Leviathan charm",
+        "next_hook":  "Fallen Angel arsonists torch eastern dockyards"
+    },
+    {
+        "chapter":  22,
+        "title":  "Fire on the Water",
+        "location":  "Kuoh Eastern Dockyards",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Ddraig",
+                               "Fallen Angel Arsonists"
+                           ],
+        "plot_thread_resolved":  "Doused dockyard fire with seawater; downed one arsonist despite rib graze",
+        "next_hook":  "Second arsonist flees toward Kuoh Academy dorms"
+    },
+    {
+        "chapter":  23,
+        "title":  "The Dormitory Roof",
+        "location":  "Kuoh Academy Dormitory Roof",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Akeno Himejima",
+                               "Fallen Angel Arsonist"
+                           ],
+        "plot_thread_resolved":  "Outlasted stimulant-boosted arsonist; Akeno finishes him",
+        "next_hook":  "Rias\u0027s Rating Game moved up to tomorrow night"
+    },
+    {
+        "chapter":  24,
+        "title":  "The Night Before the Game",
+        "location":  "Occult Research Clubroom",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Rias Gremory",
+                               "Asia Argento"
+                           ],
+        "plot_thread_resolved":  "Gave Rias tactical intel on Riser\u0027s flames; stayed in Kuoh to guard perimeter",
+        "next_hook":  "Spatial rift tears open above abandoned church"
+    },
+    {
+        "chapter":  25,
+        "title":  "The Rating Game\u0027s Shadow",
+        "location":  "Abandoned Church Catacombs",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sona Sitri",
+                               "Freed Sellzen"
+                           ],
+        "plot_thread_resolved":  "Entered catacombs to disarm Holy-Light detonator",
+        "next_hook":  "Freed Sellzen ambushes Renji with twin Excalibur fragments"
+    },
+    {
+        "chapter":  26,
+        "title":  "Catacomb Steel",
+        "location":  "Abandoned Church Catacombs",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Freed Sellzen",
+                               "Sona Sitri",
+                               "Tsubaki Shinra"
+                           ],
+        "plot_thread_resolved":  "Disarmed detonator (taking palm burn) and knocked out Freed",
+        "next_hook":  "Sky turns crimson as Rias\u0027s Rating Game ends"
+    },
+    {
+        "chapter":  27,
+        "title":  "The Engagement Hall",
+        "location":  "Kuoh Academy Courtyard",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Riser Phenex",
+                               "Rias Gremory",
+                               "Grayfia Lucifuge"
+                           ],
+        "plot_thread_resolved":  "Riser wins Rating Game; Renji interrupts to claim salvage rights",
+        "next_hook":  "Riser threatens to burn Renji for the Excalibur fragments"
+    },
+    {
+        "chapter":  28,
+        "title":  "The Price of Pride",
+        "location":  "Kuoh Academy Courtyard",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Riser Phenex",
+                               "Grayfia Lucifuge"
+                           ],
+        "plot_thread_resolved":  "Humiliated Riser with captured Grigori badge; locked in sanctioned duel in 3 days",
+        "next_hook":  "System locks quest: Dismantle the Immortal Phoenix"
+    },
+    {
+        "chapter":  29,
+        "title":  "Studying the Flame",
+        "location":  "Sitri Restricted Archives",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sona Sitri",
+                               "Tsubaki Shinra",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Identified Riser\u0027s oxygen/thermal equilibrium flaw",
+        "next_hook":  "Serafall\u0027s charm alerts Renji to an attack on the Sitri safehouse"
+    },
+    {
+        "chapter":  30,
+        "title":  "Prelude to the Eclipse",
+        "location":  "Sitri Safehouse \u0026 Academy Rooftop",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Karlamine",
+                               "Raynare",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Drove off Karlamine; confirmed Kokabiel won\u0027t interrupt duel; mastered Leviathan-Boosted sphere",
+        "next_hook":  "Sanctioned duel against Riser Phenex tomorrow night"
+    },
+    {
+        "chapter":  31,
+        "title":  "The Arena Barrier",
+        "location":  "Kuoh Outer Sports Complex",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Riser Phenex",
+                               "Grayfia Lucifuge"
+                           ],
+        "plot_thread_resolved":  "Entered sanctioned duel; landed Boosted knee to Riser\u0027s ribs",
+        "next_hook":  "Riser regenerates instantly and grabs Renji\u0027s blazer"
+    },
+    {
+        "chapter":  32,
+        "title":  "Burning Wings",
+        "location":  "Kuoh Outer Sports Complex",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Riser Phenex",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Ruptured underground sprinkler mains to blind Riser in steam",
+        "next_hook":  "Riser dives into Renji\u0027s Leviathan-Boosted sphere"
+    },
+    {
+        "chapter":  33,
+        "title":  "Suffocating the Flame",
+        "location":  "Kuoh Outer Sports Complex",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Riser Phenex",
+                               "Rias Gremory",
+                               "Sona Sitri"
+                           ],
+        "plot_thread_resolved":  "Suppressed Riser\u0027s Phoenix regeneration; Riser shatters sphere with Phoenix tears",
+        "next_hook":  "Both fighters hit the turf exhausted"
+    },
+    {
+        "chapter":  34,
+        "title":  "Crimson Tyrant",
+        "location":  "Kuoh Outer Sports Complex",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil (Overdrive)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Riser Phenex",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Used Crimson Tyrant Overdrive to knock Riser unconscious",
+        "next_hook":  "Riser\u0027s flames fail to reignite for three seconds"
+    },
+    {
+        "chapter":  35,
+        "title":  "Judgment of the Lucifer",
+        "location":  "Kuoh Outer Sports Complex",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil (Recovering)",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Grayfia Lucifuge",
+                               "Sirzechs Lucifer",
+                               "Riser Phenex"
+                           ],
+        "plot_thread_resolved":  "Declared winner of sanctioned duel",
+        "next_hook":  "Sirzechs Lucifer arrives at the arena"
+    },
+    {
+        "chapter":  36,
+        "title":  "The Lucifer\u0027s Offer",
+        "location":  "Kuoh Outer Sports Complex",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sirzechs Lucifer",
+                               "Grayfia Lucifuge",
+                               "Sona Sitri"
+                           ],
+        "plot_thread_resolved":  "Refused Gremory title; secured provisional truce",
+        "next_hook":  "Kokabiel\u0027s black magic array expands over Kuoh Academy"
+    },
+    {
+        "chapter":  37,
+        "title":  "The Night Sky Fractures",
+        "location":  "Kuoh Outer Sports Complex",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Sirzechs Lucifer",
+                               "Asia Argento",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Asia heals Renji\u0027s burns; System locks Claim the Kuoh Battlefield",
+        "next_hook":  "Renji sprints north toward Kuoh Academy"
+    },
+    {
+        "chapter":  38,
+        "title":  "Twilight on the Turf",
+        "location":  "Kuoh Academy Gate \u0026 Northern Road",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Rias Gremory",
+                               "Kiba Yuuto"
+                           ],
+        "plot_thread_resolved":  "Coordinated courtyard defense with Rias; reached Kiba",
+        "next_hook":  "Cerberus hound blocks the northern road"
+    },
+    {
+        "chapter":  39,
+        "title":  "The Cerberus Gate",
+        "location":  "Kuoh Academy Northern Road",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Kiba Yuuto",
+                               "Kokabiel",
+                               "Freed Sellzen"
+                           ],
+        "plot_thread_resolved":  "Defeated two Cerberus hounds with Kiba",
+        "next_hook":  "Kokabiel and Freed hover above the academy courtyard"
+    },
+    {
+        "chapter":  40,
+        "title":  "Fallen Wings Over Kuoh",
+        "location":  "Kuoh Academy Rear Courtyard",
+        "active_arc":  "Act I: The Kuoh Chessboard",
+        "power_tier":  "High Devil",
+        "key_characters":  [
+                               "Renji Kurosawa",
+                               "Kokabiel",
+                               "Freed Sellzen",
+                               "Rias Gremory",
+                               "Sona Sitri",
+                               "Ddraig"
+                           ],
+        "plot_thread_resolved":  "Challenged Kokabiel with the captured Excalibur fragment",
+        "next_hook":  "Renji meets Kokabiel\u0027s mountain-splitting light-spear head-on"
+    }
+]

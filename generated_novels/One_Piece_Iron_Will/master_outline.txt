@@ -1,0 +1,268 @@
+# ONE PIECE: IRON WILL OF THE SEA
+## Master Narrative Blueprint & 200-Chapter Master Architecture
+
+---
+
+### CORE SYSTEM & CREW ARCHITECTURE SUMMARY
+
+* **Monkey D. Luffy**: Supreme Conqueror / Brawler. Zero Devil Fruit. Master of *Advanced Haoshoku* (Conqueror’s Coating), *Internal Destruction Ryuo*, and *Future Sight*. Immune to Seastone stamina drain; swims at leviathan speeds.
+* **Roronoa Zoro**: First Mate / Master Swordsman. Wado Ichimonji, Sandai Kitetsu, Enma. King of Hell Conqueror’s Coating, pure demonic physical conditioning.
+* **Nami**: Navigator / Sea Queen. Weather-manipulating Sorcery Clima-Tact, Awoken Observation Haki (senses micro-currents, barometric shifts, pressure waves), master oceanic swimmer.
+* **Sanji**: Striker Vanguard / Chef. *Ifrit Jambe* (blue-hot friction kinetic flame without fruit), supersonic *Blue Walk*, hardened Armament Haki, exoskeleton-level physical density.
+* **Franky**: Master Shipwright / Battle Cyborg. Steel/Titanium frame, Seastone-reinforced hull architecture, kinetic artillery, engineer of the *Thousand Sunny*.
+* **Trafalgar D. Water Law**: Chief Medical Officer / Precision Combat Surgeon. Non-Fruit user. Cursed Nodachi *Kikoku*, nerve-severing Armament Haki, pressure-point anatomical strike master, combat pharmacology.
+* **Jinbe**: Helmsman / Master of the Tides. Fishman Karate Grandmaster, ocean manipulation, internal shockwaves, impenetrable Iron Body Armament defense.
+* **Yamato**: Oni Vanguard / Heavy Bruiser. Female Oni warrior (`she/her`). Spiked Kanabo *Takeru*, Advanced Conqueror’s Coating (*Raimei Hakke*), titanic physical endurance.
+* **Usopp**: Sniper / Recon Specialist. Kuro Kabuto, extreme-range Advanced Observation Haki (Aura Vision over miles), custom Seastone kinetic ballistics, Pop Greens, Impact Dials.
+
+---
+
+# ARC 1: THE EAST BLUE CLEANSING (CHAPTERS 1 – 35)
+
+#### Chapter 1: The Ocean Rejects the Weak
+- **Setting & Present Characters**: Foosha Village dockside & Mt. Colbo. Luffy (age 7), Shanks, Garp.
+- **Event / Scene**: Red-Haired Shanks returns missing an arm. Luffy gazes at the Gomu Gomu no Mi in its chest and flatly refuses to eat it, declaring that a true King rules the sea itself rather than trading his ability to swim for a magical trick. Garp laughs uproariously and drags Luffy to the mountains.
+- **Conflict / Revelation**: Luffy commits to the "Battleship Bag" regimen—punching unarmored warship steel until his knuckles calcify into iron.
+- **Ending Hook**: Ten years pass; seventeen-year-old Luffy punches a Sea King into meat with a single un-enhanced Haki shockwave.
+
+#### Chapter 2: The Battleship Breaker Sets Sail
+- **Setting & Present Characters**: Foosha Village harbor. Luffy, Makino, Woop Slap.
+- **Event / Scene**: Luffy sets sail in a small dinghy. A whirlpool threatens to swallow him; instead of panicking, Luffy dives into the raging water, swims out, and shatters the sea floor vortex with a raw underwater strike.
+- **Conflict / Revelation**: Luffy establishes his core rule: he will recruit only non-Fruit users capable of conquering the open ocean through pure strength and Haki.
+- **Ending Hook**: Spotting Alvida’s ship in the distance, Luffy grins as cannonballs bounce off his hardened chest.
+
+#### Chapter 3: Iron Knuckles vs. Iron Club
+- **Setting & Present Characters**: Alvida’s ship & Goat Island. Luffy, Coby, Alvida.
+- **Event / Scene**: Luffy boards Alvida’s ship, casually ignoring her iron spiked club. When she strikes him, his raw bone density snaps her weapon. He knocks her across the horizon with an un-infused Ryuo punch.
+- **Conflict / Revelation**: Coby learns that strength is not granted by Devil Fruits, but forged through pain. Luffy agrees to drop Coby at Shells Town.
+- **Ending Hook**: Marine Captain Morgan’s reign of terror is revealed, along with a imprisoned swordsman tied to a post.
+
+#### Chapter 4: The Demonic Swordsman of Shells Town
+- **Setting & Present Characters**: Shells Town Marine Base. Luffy, Zoro, Coby, Helmeppo.
+- **Event / Scene**: Luffy walks into the execution yard and meets Roronoa Zoro. Luffy recognizes Zoro’s insane physical conditioning and offers him the position of First Mate—on the condition that Zoro never relies on Devil Fruit shortcuts.
+- **Conflict / Revelation**: Zoro demands his three swords back. Helmeppo tries to execute him early, but Luffy intercepts the bullets with bare skin.
+- **Ending Hook**: Captain Morgan steps into the courtyard with his axe-arm gleaming in the sun.
+
+#### Chapter 5: Shattering the Axe
+- **Setting & Present Characters**: Shells Town Yard. Luffy, Zoro, Captain Morgan, Marines.
+- **Event / Scene**: Zoro retrieves his swords and slashes through Morgan’s elite guards. Luffy fights Morgan head-on, bypassing Morgan’s steel armor with internal shockwaves.
+- **Conflict / Revelation**: Morgan’s axe-arm is sheared in half by Zoro’s *Oni Giri*. Zoro accepts Luffy’s offer, recognizing Luffy’s raw strength matches his ambition.
+- **Ending Hook**: A small marine dinghy leaves Shells Town; Zoro notices Luffy has no navigator and no compass.
+
+#### Chapter 6: The Sea Queen of Orange Town
+- **Setting & Present Characters**: Orange Town. Luffy, Zoro, Nami, Buggy’s Pirates.
+- **Event / Scene**: Nami tricks Luffy into being captured by Buggy to steal his grand line map. Buggy attempts to execute Luffy with a Buggy Ball.
+- **Conflict / Revelation**: Luffy flexes his core muscles, absorbing the kinetic blast of the cannonball and throwing it back into Buggy’s fortress with his bare hands. Nami is shocked by his inhuman physical resistance.
+- **Ending Hook**: Buggy splits his body using the Chop-Chop Fruit, mocking physical brawlers.
+
+#### Chapter 7: Grounding the Chop-Chop Fruit
+- **Setting & Present Characters**: Orange Town square. Luffy, Zoro, Nami, Buggy, Cabaji.
+- **Event / Scene**: Zoro slashes Cabaji despite his wounds. Buggy flies his limbs around Luffy, but Luffy uses early Observation Haki to read the air currents and grabs Buggy’s main torso, slamming it into the cobble until Buggy passes out.
+- **Conflict / Revelation**: Luffy proves that Logia and Paramecia body alterations are useless against proper spatial awareness and physical locking. Nami agrees to act as temporary navigator.
+- **Ending Hook**: Nami realizes Luffy can read barometric pressure changes by feeling the wind on his skin.
+
+#### Chapter 8: The Lies of Syrup Village
+- **Setting & Present Characters**: Syrup Village slope. Luffy, Zoro, Nami, Usopp, Kaya.
+- **Event / Scene**: The crew arrives at Syrup Village looking for a larger ship. They meet Usopp, who boasts of an army of 8,000 men. Luffy sees through his bravado, noticing Usopp’s absurd kinetic accuracy with a sling.
+- **Conflict / Revelation**: Captain Kuro’s assassination plot against Lady Kaya is exposed by Usopp, but the village rejects Usopp’s warnings.
+- **Ending Hook**: Kuro’s Black Cat Pirates prepare to storm the ocean slope at dawn.
+
+#### Chapter 9: The Slopes of Blood and Iron
+- **Setting & Present Characters**: Northern Cliff, Syrup Village. Luffy, Zoro, Nami, Usopp, Jango, Buchi, Sham.
+- **Event / Scene**: Zoro and Luffy hold the slope. Zoro destroys Buchi and Sham’s cat-claws with sheer sword weight. Usopp uses custom oil-pellets to set Jango’s sleep hypnotists ablaze.
+- **Conflict / Revelation**: Kuro appears, utilizing his *Pussyfoot Maneuver* to vanish at extreme speed.
+- **Ending Hook**: Kuro boasts that his speed makes him invisible to the naked eye.
+
+#### Chapter 10: Catching the Silent Speed
+- **Setting & Present Characters**: Syrup Village Cliff. Luffy, Kuro.
+- **Event / Scene**: Kuro flashes around cutting everything in sight. Luffy closes his eyes, uses Observation Haki to track the displacement of dust, grabs Kuro mid-blade strike by the face, and drives him into the cliff face.
+- **Conflict / Revelation**: Luffy shatters Kuro’s stealth blades with his bare teeth. Kuro is permanently broken.
+- **Ending Hook**: Kaya gifts the crew the *Going Merry*; Usopp is formally invited as the crew’s Recon Specialist and Sniper.
+
+#### Chapter 11: The Ocean Restaurant Baratie
+- **Setting & Present Characters**: Ocean Restaurant Baratie deck. Luffy, Zoro, Nami, Usopp, Sanji, Zeff, Fullbody.
+- **Event / Scene**: The Straw Hats dock at Baratie. Luffy witnesses Sanji pummel Marine Lieutenant Fullbody for wasting food. Sanji demonstrates incredible leg strength without any Fruit power.
+- **Conflict / Revelation**: Krieg’s massive battered fleet approaches the sea restaurant, starving and desperate.
+- **Ending Hook**: Don Krieg’s flagship docks; Krieg demands food and the Baratie itself.
+
+#### Chapter 12: The Iron Giant vs. The Armored Fleet
+- **Setting & Present Characters**: Baratie sea deck. Luffy, Sanji, Zeff, Don Krieg, Gin.
+- **Event / Scene**: Sanji feeds Gin. Krieg rewards their mercy by launching a full-scale assault. Luffy steps onto the floating wrecks, tearing apart Krieg’s heavy shield with a single bare-knuckle thrust.
+- **Conflict / Revelation**: Krieg unleashes his poison gas (MH5). Nami reads the wind vector and warns Luffy; Luffy inhales deep, blowing the gas cloud back into Krieg’s troops with a massive lung burst.
+- **Ending Hook**: A dark silhouette cuts Krieg’s flagship in half with a single sword stroke.
+
+#### Chapter 13: The World’s Strongest Blade
+- **Setting & Present Characters**: Ruins of Krieg’s flagship. Zoro, Dracule Mihawk, Luffy.
+- **Event / Scene**: Dracule Mihawk appears. Zoro challenges him immediately to test his Santoryu against the pinnacle of swordplay.
+- **Conflict / Revelation**: Mihawk parries Zoro’s strikes with a tiny toy knife, explaining the difference between raw effort and true domain control.
+- **Ending Hook**: Zoro refuses to back down, offering his chest to Yoru; Mihawk leaves him alive, struck by his sheer spirit.
+
+#### Chapter 14: Fire of the Black Leg
+- **Setting & Present Characters**: Baratie sea platform. Sanji, Pearl, Krieg, Luffy.
+- **Event / Scene**: Fueled by Zoro’s defeat, Sanji attacks Krieg’s iron-shielded officer Pearl. Sanji spins on his heel, generating friction heat so extreme his leg ignites into bright red flame without burning his own flesh.
+- **Conflict / Revelation**: Sanji’s kick shatters Pearl’s defenses. Luffy crushes Krieg’s Wootz Steel armor through raw Armament Haki hard-point impact.
+- **Ending Hook**: Sanji accepts Luffy’s invite to be the Striker Vanguard and Chef, bidding a tearful farewell to Zeff.
+
+#### Chapter 15: Nami’s Betrayal and the Map to Arlong Park
+- **Setting & Present Characters**: Baratie deck / Grand Line border. Luffy, Zoro (bandaged), Sanji, Usopp.
+- **Event / Scene**: Nami takes the *Going Merry* and flees toward Arlong Park. Usopp tracks her path using bird migration patterns and water displacement.
+- **Conflict / Revelation**: The crew realizes Nami was acting under duress and tracking Fishman movements all along.
+- **Ending Hook**: The Straw Hats sail toward Conomi Islands on a small prize ship, intent on reclaiming their navigator.
+
+#### Chapter 16: The Fishman Hierarchy
+- **Setting & Present Characters**: Cocoyasi Village. Nami, Nojiko, Genzo, Arlong, Chew, Kuroobi.
+- **Event / Scene**: Arlong enforces his brutal tax on human lives. Nami’s secret hoard of 100 million Beli is confiscated by corrupt Marine Captain Nezumi.
+- **Conflict / Revelation**: Nami breaks down in tears, repeatedly stabbing her own shoulder tattoo until Luffy catches her arm and places his straw hat on her head.
+- **Ending Hook**: Luffy turns to Zoro, Sanji, and Usopp: "Let's go."
+
+#### Chapter 17: Storming Arlong Park
+- **Setting & Present Characters**: Arlong Park Gates. Straw Hat Pirates vs. Arlong Pirates.
+- **Event / Scene**: Luffy walks up to the front gates of Arlong Park and shatters the double steel doors with one forward palm thrust.
+- **Conflict / Revelation**: Arlong boasts that Fishmen are ten times stronger than humans and supreme in water. Luffy laughs, stating that real power comes from spirit, not gills.
+- **Ending Hook**: Arlong tosses Luffy into the ocean with his feet encased in a 5-ton stone block.
+
+#### Chapter 18: Dominating the Depths
+- **Setting & Present Characters**: Underwater under Arlong Park. Luffy, Sea Monsters.
+- **Event / Scene**: Instead of suffocating or weakening like a Fruit user, Luffy flexes his diaphragm, holding his breath easily. He shatters the stone block against his own shins under pure water pressure and swims at speed rivaling a torpedo.
+- **Conflict / Revelation**: Luffy intercepts Arlong’s sea monster Mohmoo underwater, grabbing it by the horns and spinning it out of the sea into Arlong’s tower.
+- **Ending Hook**: Arlong emerges from the water, realizing his absolute aquatic superiority has been invalidated.
+
+#### Chapter 19: The Execution of Fishman Karate
+- **Setting & Present Characters**: Arlong Park Courtyard. Sanji, Kuroobi, Zoro, Hatchan, Usopp, Chew.
+- **Event / Scene**: Sanji fights Kuroobi in the park’s pool, beating him in underwater hand-to-hand combat by blowing air into Kuroobi’s gills. Zoro cuts down Hatchan’s six swords despite severe wounds from Mihawk. Usopp snipes Chew with fire pellets.
+- **Conflict / Revelation**: The fishman officers are completely decimated by pure physical martial arts and strategic sniping.
+- **Ending Hook**: Luffy confronts Arlong in the top room of Arlong Park—the survey room where Nami was forced to draw maps.
+
+#### Chapter 20: Destruction of the Shackles
+- **Setting & Present Characters**: Arlong Park Map Room. Luffy, Arlong.
+- **Event / Scene**: Luffy looks at the blood-stained desks and map sheets. He stomps through the stone floors, destroying years of forced labor. Arlong charges with his Shark Saw.
+- **Conflict / Revelation**: Luffy catches Arlong’s jaws with his bare hands and breaks his shark teeth. He concentrates his Armament Haki into an axe-kick (*Gomu Gomu no Ono* executed through pure kinetic gravity), bringing down the entire Arlong Park tower.
+- **Ending Hook**: Nami sheds her past, officially joining as the permanent female Navigator of the Straw Hat Pirates.
+
+#### Chapter 21: The Rogue Marines and the Bounty of East Blue
+- **Setting & Present Characters**: Cocoyasi Village Plaza. Straw Hats, Marine Captain Nezumi.
+- **Event / Scene**: Nezumi attempts to seize Arlong’s wealth and arrest the Straw Hats. Zoro puts a blade to Nezumi’s throat while Nami reclaims all stolen money.
+- **Conflict / Revelation**: Nezumi files the highest first-ever bounty in East Blue history for Luffy: 30,000,000 Beli.
+- **Ending Hook**: News spreads across the world; Marine HQ takes notice of a captain who possesses zero Devil Fruit ability yet commands overwhelming physical power.
+
+#### Chapter 22: The Town of the Beginning and the End
+- **Setting & Present Characters**: Loguetown streets. Luffy, Zoro, Nami, Sanji, Usopp.
+- **Event / Scene**: The crew arrives in Loguetown to restock. Zoro buys Sandai Kitetsu and Yubashiri, testing Kitetsu’s curse by throwing it into the air over his arm; his raw spirit dominates the blade’s murderous intent.
+- **Conflict / Revelation**: Usopp acquires high-grade scope lenses and sniper gear. Sanji enters an elephant tuna cooking contest.
+- **Ending Hook**: Luffy climbs the execution platform where Gol D. Roger was executed.
+
+#### Chapter 23: The Platform of Execution
+- **Setting & Present Characters**: Loguetown Execution Square. Luffy, Buggy, Alvida, Smoker.
+- **Event / Scene**: Buggy traps Luffy on the execution scaffold with a magnetic collar. A massive storm suddenly rolls into the harbor; lightning strikes the scaffold.
+- **Conflict / Revelation**: Luffy channels the electrical discharge through his muscle mass, conducting it harmlessly into the wooden frame with zero bodily harm, grinning at the crowd.
+- **Ending Hook**: Marine Captain Smoker blocks the plaza exit, wielding his Seastone Jitte and his Smoke-Smoke Logia power.
+
+#### Chapter 24: Smoke vs. Iron Will
+- **Setting & Present Characters**: Loguetown Plaza. Luffy, Captain Smoker.
+- **Event / Scene**: Smoker transforms into smoke, claiming physical strikes cannot touch him. Luffy coats his fists in invisible Armament Haki (Emitted Ryuo), striking Smoker square in the stomach and coughing him out of his smoke form.
+- **Conflict / Revelation**: Smoker is stunned that an East Blue pirate understands advanced Haki applications to bypass Logia intangibility.
+- **Ending Hook**: A high wind sweeps through Loguetown as a hooded figure (Dragon) steps between Smoker and Luffy.
+
+#### Chapter 25: The Wind of Revolution
+- **Setting & Present Characters**: Loguetown Docks. Luffy, Dragon, Smoker, Tashigi.
+- **Event / Scene**: Dragon uses atmospheric force to clear the Straw Hats' path to the *Going Merry*. Luffy senses Dragon’s absurd Conqueror’s aura and grins, recognizing his grandfather’s realm of power.
+- **Conflict / Revelation**: The Straw Hats set sail into the raging gale toward Reverse Mountain.
+- **Ending Hook**: The crew performs the Barrel Oath on the stormy sea: All five swear their dreams on the foot of Reverse Mountain.
+
+#### Chapter 26: The Red Line Ascent
+- **Setting & Present Characters**: Reverse Mountain Canal. Straw Hat Crew.
+- **Event / Scene**: Nami guides the ship up the violent reverse current of the Red Line using atmospheric pressure feedback.
+- **Conflict / Revelation**: The sea current tries to smash the ship into the rock walls; Luffy leaps off the bow and uses his bare hands to push the ship’s hull back onto the central stream line.
+- **Ending Hook**: The ship crests the peak of Reverse Mountain and plunges headlong into the Grand Line.
+
+#### Chapter 27: The Island Whale Laboon
+- **Setting & Present Characters**: Twin Cape. Straw Hats, Crocus, Laboon.
+- **Event / Scene**: The *Going Merry* drops into the Grand Line, facing the massive mountain whale Laboon. Laboon slams his head into the Red Line in agony.
+- **Conflict / Revelation**: Crocus explains Laboon’s 50-year wait for the Rumbar Pirates. Luffy punches Laboon’s snout to start a fresh rivalry, promising to return and finish their duel.
+- **Ending Hook**: Crocus hands Nami the Log Pose, warning her of the unpredictable weather and magnetics of the Grand Line.
+
+#### Chapter 28: Welcome to Whiskey Peak
+- **Setting & Present Characters**: Whiskey Peak Harbor. Straw Hats, Mr. 8 (Igaram), Miss Monday, Mr. 9, Miss Wednesday (Vivi).
+- **Event / Scene**: The town welcomes the Straw Hats with a massive feast and endless alcohol. The entire town is secretly an army of 100 Baroque Works bounty hunters.
+- **Conflict / Revelation**: The town tries to poison/drug the crew’s food, but Law-style medical awareness (Sanji's palate) and Luffy’s high metabolic immunity render the poison useless.
+- **Ending Hook**: Zoro wakes up at midnight, drawing his blades against 100 bounty hunters.
+
+#### Chapter 29: Midnight Slaughter at Whiskey Peak
+- **Setting & Present Characters**: Whiskey Peak streets. Zoro, Baroque Works Agents (Miss Monday, Mr. 9, Mr. 8).
+- **Event / Scene**: Zoro cuts through all 100 bounty hunters single-handedly, using the flat of his blades and raw iron physical density to shatter Miss Monday’s brass knuckles.
+- **Conflict / Revelation**: Luffy wakes up, misinterpreting the battlefield, and attacks Zoro in a comedic physical clash that levels three buildings.
+- **Ending Hook**: Miss All Sunday (Robin) appears on their ship as they prepare to depart with Princess Vivi.
+
+#### Chapter 30: The Shadow of Baroque Works
+- **Setting & Present Characters**: *Going Merry* deck. Straw Hats, Princess Vivi, Robin.
+- **Event / Scene**: Robin offers the Straw Hats an Eternal Pose to Alabasta. Luffy swats the pose out of her hand, rejecting shortcuts and insisting on following the natural Log Pose path.
+- **Conflict / Revelation**: Vivi reveals Crocodile, a Shichibukai, is the head of Baroque Works and is orchestrating a civil war in Alabasta.
+- **Ending Hook**: Nami sets the course for Little Garden, where the Log Pose points next.
+
+#### Chapter 31: Prehistoric Little Garden
+- **Setting & Present Characters**: Little Garden jungle. Straw Hats, Dorry, Brogy.
+- **Event / Scene**: The crew lands on an island filled with dinosaurs and gigantic flora. They meet the two giant warriors, Dorry and Brogy, who have been dueling for 100 years.
+- **Conflict / Revelation**: Luffy learns the giants’ philosophy of absolute honor and physical combat, feeling a strong connection to Garp’s training logic.
+- **Ending Hook**: A explosive barrel hidden inside Dorry’s ale detonates, injuring the giant from within.
+
+#### Chapter 32: The Honor of Giants
+- **Setting & Present Characters**: Little Garden Central Arena. Dorry, Brogy, Luffy, Mr. 3, Miss Goldenweek.
+- **Event / Scene**: Dorry fights Brogy despite his internal burns, refusing to dishonor their century-long duel. Mr. 3 uses his Wax-Wax Fruit to lock the giants down in solid candle wax.
+- **Conflict / Revelation**: Mr. 3 builds a Giant Candle Service set to turn Zoro, Nami, and Vivi into wax statues.
+- **Ending Hook**: Zoro prepares to cut off his own feet to keep fighting; Luffy arrives on scene.
+
+#### Chapter 33: Shattering the Wax Fortress
+- **Setting & Present Characters**: Little Garden Candle Service. Luffy, Sanji, Usopp, Mr. 3, Mr. 5, Miss Valentine.
+- **Event / Scene**: Luffy attacks Mr. 3’s steel-hard wax structures. Instead of using fire, Luffy coats his fists in *Ryuo*, projecting shockwaves directly through the wax to shatter the internal structural integrity.
+- **Conflict / Revelation**: Usopp uses Pop Greens and oil pellets to set the central wax pillar on fire, freeing Zoro, Nami, and Vivi.
+- **Ending Hook**: Zoro slashes Mr. 5 into the dirt; Sanji finds Mr. 3’s hidden bungalow and answers the Unfortunate’s Den Den Mushi.
+
+#### Chapter 34: The Prince and the Log Pose
+- **Setting & Present Characters**: Mr. 3’s Hideout / Jungle. Sanji, Crocodile (via phone), Luffy, Dorry, Brogy.
+- **Event / Scene**: Sanji tricks Crocodile on the Den Den Mushi, identifying himself as "Mr. Prince" and securing an Eternal Pose to Alabasta.
+- **Conflict / Revelation**: Dorry and Brogy combine their strength to unleash *Hakoku Sovereignty*, blasting a giant hole through a gigantic island-eating goldfish so the *Merry* can escape.
+- **Ending Hook**: Nami collapses on deck with a deadly prehistoric fever (Five-Day Sickness).
+
+#### Chapter 35: The Search for a Physician
+- **Setting & Present Characters**: *Going Merry* medical bay / Open Sea. Luffy, Nami, Zoro, Sanji, Usopp, Vivi.
+- **Event / Scene**: Nami’s fever reaches 40°C. The crew shifts course immediately to find a winter island with a medical doctor.
+- **Conflict / Revelation**: Luffy promises Nami that no one on his crew will die of illness as long as he commands the ship.
+- **Ending Hook**: A drum-shaped snow island appears through the icy fog; King Wapol’s pirate ship intercepts them.
+
+---
+
+# ARC 2: THE DESERT & THE GRAND LINE (CHAPTERS 36 – 75)
+
+#### Chapter 36: The Winter Island of Drum
+- **Setting & Present Characters**: Drum Island shoreline. Straw Hats, Wapol, Dalton.
+- **Event / Scene**: Wapol tries to attack the *Merry*, but Luffy kicks him into the ocean. Dalton and the mountain guards surround the Straw Hats, wary of pirates.
+- **Conflict / Revelation**: Luffy bows his head to the villagers, begging for a doctor to save Nami rather than escalating into violence.
+- **Ending Hook**: Dalton directs them to the peak of Drum Mountain, where a rogue medical prodigy resides.
+
+#### Chapter 37: The Non-Fruit Doctor of Drum Mountain
+- **Setting & Present Characters**: Drum Castle slopes. Luffy, Sanji, Nami (carried).
+- **Event / Scene**: Luffy carries Nami and Sanji up the vertical icy cliff face with his bare fingers, cutting into solid rock. At the summit, they are met not by Chopper, but by **Trafalgar D. Water Law**—a non-Fruit surgical master who studied human anatomy, herbs, and pure Haki precision to cure fatal conditions.
+- **Conflict / Revelation**: Law operates on Nami using zero Devil Fruit magic, relying on high-precision scalpel work, pressure-point bleeding control, and specialized antibiotic extracts.
+- **Ending Hook**: Law reveals he abandoned the search for the Ope Ope no Mi after realizing true surgical mastery requires pure human mastery of internal energy.
+
+#### Chapter 38: The Royal Tyrant Returns
+- **Setting & Present Characters**: Drum Castle courtyard. Luffy, Law, Wapol, Chessmarimo.
+- **Event / Scene**: Wapol reclaims his castle, demanding the execution of all independent doctors. Law stands his ground with his cursed blade *Kikoku*, severing Chessmarimo’s nerve clusters without killing them.
+- **Conflict / Revelation**: Wapol uses his Munch-Munch factory to turn into a steel cannon monster. Luffy steps up, unbothered by Wapol’s transformations.
+- **Ending Hook**: Luffy charges his fists with heavy Armament Haki.
+
+#### Chapter 39: The Kinetic Hammer of Drum Mountain
+- **Setting & Present Characters**: Drum Castle Peak. Luffy, Wapol.
+- **Event / Scene**: Wapol fires heavy artillery at Luffy. Luffy deflects the shells with his forearm and launches a *Gomu Gomu no Bazooka* (pure dual-palm shockwave), blasting Wapol out of the kingdom into the distant ocean.
+- **Conflict / Revelation**: Luffy turns to Law and invites him to be the Straw Hats' Chief Medical Officer and Combat Doctor.
+- **Ending Hook**: Law, impressed by Luffy’s lack of fruit reliance and supreme physical Haki potential, accepts the offer.
+
+#### Chapter 40: Arrival at Nanohana
+- **Setting & Present Characters**: Nanohana Harbor, Alabasta. Straw Hats, Law, Portgas D. Ace.
+- **Event / Scene**: The Straw Hats dock in Alabasta. Luffy rushes into a restaurant and runs straight into his brother, Portgas D. Ace, and Marine Captain Smoker.
+- **Conflict / Revelation**: Ace shows off his Mera Mera no Mi power, but Luffy casually catches Ace’s fiery hand with a Haki-hardened palm, laughing at his brother's shock.
+- **Ending Hook**: Ace offers Luffy a spot in the Whitebeard Pirates; Luffy flatly refuses, declaring he will be King on his own terms.
+
+#### Chapter 41: Crossing the Burning Dunes
+- **Setting & Present Characters**: Alabasta Desert. Straw Hats, Law, Vivi.
+- **Event / Scene**: The crew marches across the scorched desert toward Yuba. Law provides the crew with
